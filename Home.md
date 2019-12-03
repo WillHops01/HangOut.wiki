@@ -5,6 +5,7 @@
 * Restricted Logged In features:
     -Group Creation
     -Group Join
+
 **2. Hosting on Heroku**
 **3. Creating Groups and Joining Groups**
 * Users can create groups or subscribe to existing groups
