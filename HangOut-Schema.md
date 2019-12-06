@@ -34,3 +34,8 @@ Respondants Table (many to many joins events to attending users?)
 Event_id
 User_id
 
+Users
+
+column_name         type        details
+id                  integer       not null, primary key
+
