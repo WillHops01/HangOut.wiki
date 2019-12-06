@@ -16,9 +16,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;},
 
 
-
-{\
-  entities: \{
+```javascript
+{
+  entities: {
     users: {
       1: {
         
@@ -26,3 +26,4 @@
     }
   }
 }
+```
