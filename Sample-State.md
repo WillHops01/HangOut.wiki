@@ -17,8 +17,8 @@
 
 
 
-{
-  entities: {
+{\
+  entities: \{
     users: {
       1: {
         
