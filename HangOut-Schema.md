@@ -43,3 +43,12 @@ USERS:
 | password_digest 	| string  	| not null                  	|
 | session_token   	| string  	| not null, indexed         	|
 
+GROUPS:
+
+| Column Name 	| Type    	| Details                   	|
+|-------------	|---------	|---------------------------	|
+| id          	| integer 	| not null, primary key     	|
+| name        	| string  	| not null, indexed, unique 	|
+| description 	| text    	| not null                  	|
+| activities  	| array   	| array: true, default: []  	|
+
