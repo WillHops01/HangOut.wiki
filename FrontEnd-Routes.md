@@ -4,10 +4,10 @@
         * Main Component
         * Footer
 
-/login 
-    -SessionForm
-/signup
-    -SessionForm
+* /login
+    * SessionForm
+* /signup
+    * SessionForm
 
 /groups
     -results of search performed from main Component
