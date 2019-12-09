@@ -10,16 +10,18 @@ USERS:
 | updated_at      | datetime | not null                  |
 | long            | float    | not null                  |
 | lat             | float    | not null                  |
+| email           | string   | not null, indexed         |
 
 associated to Events through Groups?
 
 
 MEMBERS: (joins table for users and groups)
 
-| Column Name 	| Type    	| Details     	|
-|-------------	|---------	|-------------	|
-| user_id     	| integer 	| foreign key 	|
-| group_id    	| integer 	| foreign key 	|
+| Column Name | Type    | Details     |
+|-------------|---------|-------------|
+| user_id     | integer | foreign key |
+| group_id    | integer | foreign key |
+| id          | integer | primary key |
 
 GROUPS:
 
