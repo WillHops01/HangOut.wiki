@@ -53,7 +53,7 @@ EVENTS:
 | long        | float    | not null              |
 | lat         | float    | not null              |
 
-SUGGESTED_EVENTS: (joins users to table based on location/interest)
+SUGGESTED_EVENTS: (joins USERS to EVENTS based on location/interest)
 
 | Column Name | Type    | Details     |
 |-------------|---------|-------------|
