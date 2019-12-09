@@ -37,10 +37,15 @@ GROUPS:
 
 EVENTS:
 
-| Column Name 	| Type    	| Details               	|
-|-------------	|---------	|-----------------------	|
-| name        	| string  	| indexed, null: false  	|
-| description 	| text    	| null: false           	|
-| date        	| date    	| indexed, null: false  	|
-| id          	| integer 	| primary key           	|
-| group_id    	| integer 	| foreign key           	|
+| Column Name | Type     | Details               |
+|-------------|----------|-----------------------|
+| name        | string   | indexed, null: false  |
+| description | text     | null: false           |
+| date        | date     | indexed, null: false  |
+| id          | integer  | primary key           |
+| group_id    | integer  | foreign key, not null |
+| creator_id  | integer  | foreign key, not null |
+| created_at  | datetime | not null              |
+| updated_at  | datetime | not null              |
+| long        | float    | not null              |
+| lat         | float    | not null              |
