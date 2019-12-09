@@ -10,7 +10,7 @@
     * SessionForm
 
 * /groups
-    *results of search performed from main Component
+    * results of search performed from main Component
 
 /groups/:groupid
     -detailed information regarding a specific groupid
