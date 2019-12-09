@@ -1,8 +1,8 @@
 * Root
     * App
-        -NavBar
-        -Main Component
-        -Footer
+        * NavBar
+        * Main Component
+        * Footer
 
 /login 
     -SessionForm
