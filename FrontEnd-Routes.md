@@ -9,8 +9,8 @@
 * /signup
     * SessionForm
 
-/groups
-    -results of search performed from main Component
+* /groups
+    *results of search performed from main Component
 
 /groups/:groupid
     -detailed information regarding a specific groupid
