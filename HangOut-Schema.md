@@ -1,11 +1,15 @@
 USERS:
 
-| Column Name     	| Type    	| Details                   	|
-|-----------------	|---------	|---------------------------	|
-| id              	| integer 	| not null, primary key     	|
-| username        	| string  	| not null, indexed, unique 	|
-| password_digest 	| string  	| not null                  	|
-| session_token   	| string  	| not null, indexed         	|
+| Column Name     | Type     | Details                   |
+|-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
+| username        | string   | not null, indexed, unique |
+| password_digest | string   | not null                  |
+| session_token   | string   | not null, indexed         |
+| created_at      | datetime | not null                  |
+| updated_at      | datetime | not null                  |
+| long            | float    | not null                  |
+| lat             | float    | not null                  |
 
 associated to Events through Groups?
 
@@ -19,12 +23,17 @@ MEMBERS: (joins table for users and groups)
 
 GROUPS:
 
-| Column Name 	| Type    	| Details                   	|
-|-------------	|---------	|---------------------------	|
-| id          	| integer 	| not null, primary key     	|
-| name        	| string  	| not null, indexed, unique 	|
-| description 	| text    	| not null                  	|
-| activities  	| array   	| array: true, default: []  	|
+| Column Name | Type     | Details                   |
+|-------------|----------|---------------------------|
+| id          | integer  | not null, primary key     |
+| name        | string   | not null, indexed, unique |
+| description | text     | not null                  |
+| activities  | array    | array: true, default: []  |
+| created_at  | datetime | not null                  |
+| updated_at  | datetime | not null                  |
+| creator_id  | integer  | foreign_key,not null      |
+| long        | float    | not null                  |
+| lat         | float    | not null                  |
 
 EVENTS:
 
