@@ -1,5 +1,5 @@
--Root
-    -App
+* Root
+    * App
         -NavBar
         -Main Component
         -Footer
