@@ -1,28 +1,26 @@
 USERS:
 
-| Column Name         | Type     | Details                   |
-|---------------------|----------|---------------------------|
-| id                  | integer  | not null, primary key     |
-| username            | string   | not null, indexed, unique |
-| password_digest     | string   | not null                  |
-| session_token       | string   | not null, indexed         |
-| created_at          | datetime | not null                  |
-| updated_at          | datetime | not null                  |
-| long                | float    | not null                  |
-| lat                 | float    | not null                  |
-| email               | string   | not null, indexed         |
-| favorite_activities | array    |                           |
-
-associated to Events through Groups?
-
+| Column Name     | Type     | Details                   |
+|-----------------|----------|---------------------------|
+| id              | integer  | not null, primary key     |
+| username        | string   | not null, indexed, unique |
+| password_digest | string   | not null                  |
+| session_token   | string   | not null, indexed         |
+| created_at      | datetime | not null                  |
+| updated_at      | datetime | not null                  |
+| long            | float    | not null                  |
+| lat             | float    | not null                  |
+| email           | string   | not null, indexed         |
 
 MEMBERS: (joins table for users and groups)
 
-| Column Name | Type    | Details     |
-|-------------|---------|-------------|
-| user_id     | integer | foreign key |
-| group_id    | integer | foreign key |
-| id          | integer | primary key |
+| Column Name | Type     | Details     |
+|-------------|----------|-------------|
+| user_id     | integer  | foreign key |
+| group_id    | integer  | foreign key |
+| id          | integer  | primary key |
+| created_at  | datetime | not null    |
+| updated_at  | datetime | not null    |
 
 GROUPS:
 
@@ -37,6 +35,7 @@ GROUPS:
 | creator_id  | integer  | foreign_key,not null      |
 | long        | float    | not null                  |
 | lat         | float    | not null                  |
+| private     | bool     | default false             |
 
 EVENTS:
 
