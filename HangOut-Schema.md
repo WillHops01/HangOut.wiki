@@ -29,7 +29,6 @@ GROUPS:
 | id          | integer  | not null, primary key     |
 | name        | string   | not null, indexed, unique |
 | description | text     | not null                  |
-| activities  | array    | array: true, default: []  |
 | created_at  | datetime | not null                  |
 | updated_at  | datetime | not null                  |
 | creator_id  | integer  | foreign_key,not null      |
