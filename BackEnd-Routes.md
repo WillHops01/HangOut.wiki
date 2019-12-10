@@ -15,8 +15,10 @@ Groups:
 
 Events:
 * GET /api/events - returns all events for relevant params
-* GET /api/users/:id/events - returns all events for a given user
-* GET /api/groups/id/events - returns all events for a given group
+* POST /api/groups - creates a new group
+* PATCH /api/groups - edits a group
+* DELETE /api/groups - deletes a group
 * POST /api/groups/:id/events - creates a new event for a given group
-* PATCH /api/groups/:id/events/:id - edits an event
-* DELETE /api/groups.:id/events/:id - deletes an event
+* GET /api/events/:id/ - returns a specific event
+* PATCH /api/events/:id/ - edits an event
+* DELETE /api/events:id/ - deletes an event
