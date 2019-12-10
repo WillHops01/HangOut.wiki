@@ -1,6 +1,6 @@
 Users:
-    * GET /api/users -returns user information for displayed group and/or event
-    * POST /api/users- sign up
+* GET /api/users -returns user information for displayed group and/or event
+* POST /api/users- sign up
 
 Session: 
     * POST /api/Session
