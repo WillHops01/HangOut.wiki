@@ -89,4 +89,6 @@ Rather than setting the state of each element on each iteration, instead we crea
 * group events, 
 * user calendar, 
 * event RSVPS
+* search
+* Google location API
 
