@@ -15,9 +15,10 @@ Users can:
 * join groups they are interested in
 
 ## Technologies Used
-**Ruby on Rails** -
-**React** -
-**Redux** -
+**Ruby on Rails** -  
+**React** -  
+**Redux** -  
+
 
 
 ## Notable Features
